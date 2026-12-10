@@ -1,12 +1,12 @@
 {
-    "version": "0.4.3",
+    "version": "0.4.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/barathanaslan/tailmon/releases/download/v0.4.3/tailmon_0.4.3_windows_amd64.zip",
+            "url": "https://github.com/barathanaslan/tailmon/releases/download/v0.4.6/tailmon_0.4.6_windows_amd64.zip",
             "bin": [
                 "tailmon.exe"
             ],
-            "hash": "996ced5bbf030ea3943328fd712947e2c21208656c8a5dfa22c724b03d46db90"
+            "hash": "4fce4ab2c8ad9eb31ad7ea9031a504e9b5e1729e0ee5c23b5b4863f87540cbe3"
         }
     },
     "homepage": "https://github.com/barathanaslan/tailmon",
